@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<usuarios>
+    <usuario>
+        <nombre>SMITH</nombre>
+        <correo>smith@email.com</correo>
+    </usuario>
+    <usuario>
+        <nombre>ZAYAS</nombre>
+        <correo>zayas@email.com</correo>
+    </usuario>
+</usuarios>
